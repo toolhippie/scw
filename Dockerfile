@@ -1,7 +1,7 @@
 FROM ghcr.io/dockhippie/golang:1.27@sha256:11ae52bac314afb7f6cd45c9d109a6416fbf514994bedc4c5f3f7986f375232b AS build
 
 # renovate: datasource=github-releases depName=scaleway/scaleway-cli
-ENV SCW_VERSION=2.68.0
+ENV SCW_VERSION=2.69.0
 
 RUN git clone -b v${SCW_VERSION} https://github.com/scaleway/scaleway-cli.git /srv/app/src && \
   cd /srv/app/src && \
